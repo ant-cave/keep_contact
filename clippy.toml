@@ -1,0 +1,4 @@
+# Clippy配置
+# 允许一些在MVP阶段可能出现的警告
+too-many-arguments-threshold = 7
+type-complexity-threshold = 250
